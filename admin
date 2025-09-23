@@ -1,0 +1,80 @@
+export default function AdminPage() {
+  return (
+    <div className="flex min-h-screen bg-gray-100">
+      {/* Sidebar */}
+      <aside className="w-64 bg-white shadow-md flex flex-col">
+        <div className="p-4 text-2xl font-bold border-b">
+          Admin Studio
+        </div>
+        <nav className="flex-1 p-4 space-y-3">
+          <a href="#" className="block px-3 py-2 rounded-md hover:bg-gray-200">Dashboard</a>
+          <a href="#" className="block px-3 py-2 rounded-md hover:bg-gray-200">Orders</a>
+          <a href="#" className="block px-3 py-2 rounded-md hover:bg-gray-200">Menu</a>
+          <a href="#" className="block px-3 py-2 rounded-md hover:bg-gray-200">Users</a>
+          <a href="#" className="block px-3 py-2 rounded-md hover:bg-gray-200">Settings</a>
+        </nav>
+        <div className="p-4 border-t text-sm text-gray-500">
+          © 2025 Restaurant App
+        </div>
+      </aside>
+
+      {/* Main Content */}
+      <div className="flex-1 flex flex-col">
+        {/* Top Bar */}
+        <header className="bg-white shadow-sm p-4 flex justify-between items-center">
+          <h1 className="text-xl font-semibold">Dashboard</h1>
+          <button className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600">
+            Logout
+          </button>
+        </header>
+
+        {/* Content Area */}
+        <main className="flex-1 p-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-white shadow rounded-lg p-4">
+              <h2 className="text-lg font-semibold">Total Orders</h2>
+              <p className="text-3xl font-bold mt-2">128</p>
+            </div>
+            <div className="bg-white shadow rounded-lg p-4">
+              <h2 className="text-lg font-semibold">Revenue</h2>
+              <p className="text-3xl font-bold mt-2">$4,560</p>
+            </div>
+            <div className="bg-white shadow rounded-lg p-4">
+              <h2 className="text-lg font-semibold">Active Users</h2>
+              <p className="text-3xl font-bold mt-2">45</p>
+            </div>
+          </div>
+
+          {/* Example Table */}
+          <div className="bg-white shadow rounded-lg p-4 mt-6">
+            <h2 className="text-lg font-semibold mb-4">Recent Orders</h2>
+            <table className="w-full border-collapse">
+              <thead>
+                <tr className="bg-gray-50 text-left">
+                  <th className="border-b p-2">Order ID</th>
+                  <th className="border-b p-2">Customer</th>
+                  <th className="border-b p-2">Status</th>
+                  <th className="border-b p-2">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border-b p-2">#001</td>
+                  <td className="border-b p-2">John Doe</td>
+                  <td className="border-b p-2 text-green-600 font-medium">Delivered</td>
+                  <td className="border-b p-2">$24.99</td>
+                </tr>
+                <tr>
+                  <td className="border-b p-2">#002</td>
+                  <td className="border-b p-2">Sarah Smith</td>
+                  <td className="border-b p-2 text-yellow-600 font-medium">Pending</td>
+                  <td className="border-b p-2">$18.50</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+  );
+}
